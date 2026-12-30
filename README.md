@@ -1,6 +1,6 @@
 # chatbot
 
-The starting skeleton for a voice assistant, from an early experiment. There is no AI in it yet: the server only sends back what you send it.
+The starting skeleton for a voice assistant, from December 2025. There is no AI in it yet: the server only sends back what you send it.
 
 ## What works
 
